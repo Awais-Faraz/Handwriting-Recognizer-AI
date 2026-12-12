@@ -1,0 +1,52 @@
+2026-12-12 01:56:11,957 | ERROR   | handwriting_ai.gui.app | Unhandled GUI exception
+Traceback (most recent call last):
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2079, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 862, in callit
+    func(*args)
+    ~~~~^^^^^^^
+  File "C:\Users\EHSAN computers\Downloads\Handwriting_Recognizer_AI\Handwriting_Recognizer_AI\handwriting_ai\gui\camera.py", line 53, in _tick
+    self.preview.configure(image=img, text="")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EHSAN computers\Downloads\Handwriting_Recognizer_AI\Handwriting_Recognizer_AI\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 256, in configure
+    self._update_image()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\EHSAN computers\Downloads\Handwriting_Recognizer_AI\Handwriting_Recognizer_AI\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 159, in _update_image
+    self._label.configure(image=self._image.create_scaled_photo_image(self._get_widget_scaling(),
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                                      self._get_appearance_mode()))
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1828, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1812, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+2026-12-12 01:56:12,056 | ERROR   | handwriting_ai.gui.app | GUI error: Traceback (most recent call last):
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2079, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 862, in callit
+    func(*args)
+    ~~~~^^^^^^^
+  File "C:\Users\EHSAN computers\Downloads\Handwriting_Recognizer_AI\Handwriting_Recognizer_AI\handwriting_ai\gui\camera.py", line 53, in _tick
+    self.preview.configure(image=img, text="")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EHSAN computers\Downloads\Handwriting_Recognizer_AI\Handwriting_Recognizer_AI\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 256, in configure
+    self._update_image()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\EHSAN computers\Downloads\Handwriting_Recognizer_AI\Handwriting_Recognizer_AI\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 159, in _update_image
+    self._label.configure(image=self._image.create_scaled_photo_image(self._get_widget_scaling(),
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                                      self._get_appearance_mode()))
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1828, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EHSAN computers\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1812, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+

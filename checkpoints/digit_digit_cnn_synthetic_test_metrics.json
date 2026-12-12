@@ -1,0 +1,7 @@
+{
+  "test_acc": 0.9986666666666667,
+  "test_loss": 0.023711036483446756,
+  "test_macro_f1": 0.9986666518516871,
+  "data_source": "synthetic",
+  "examples": []
+}

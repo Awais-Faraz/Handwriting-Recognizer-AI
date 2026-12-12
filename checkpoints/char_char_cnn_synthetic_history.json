@@ -1,0 +1,81 @@
+{
+  "history": {
+    "train_loss": [
+      2.7268605861028035,
+      1.1670439006487527,
+      0.8834983174641927,
+      0.7904251576105754,
+      0.7319227824211121,
+      0.6981929240544638,
+      0.6720110216140747,
+      0.6541879734357198,
+      0.6591379020055135,
+      0.6269202863375346
+    ],
+    "train_acc": [
+      0.2984,
+      0.7697333333333334,
+      0.8745333333333334,
+      0.9066,
+      0.9219333333333334,
+      0.9302666666666667,
+      0.9381333333333334,
+      0.9458,
+      0.9436666666666667,
+      0.9549333333333333
+    ],
+    "val_loss": [
+      0.746247994740804,
+      0.37323818079630533,
+      0.2432891829808553,
+      0.19762126715977987,
+      0.1850819183985392,
+      0.20071958080927532,
+      0.14758223168055218,
+      0.16504561893145242,
+      0.14929272850354514,
+      0.1402945028146108
+    ],
+    "val_acc": [
+      0.7733333333333333,
+      0.878,
+      0.9213333333333333,
+      0.934,
+      0.9256666666666666,
+      0.917,
+      0.9466666666666667,
+      0.934,
+      0.9366666666666666,
+      0.9433333333333334
+    ]
+  },
+  "config": {
+    "task": "char",
+    "data_source": "synthetic",
+    "epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 5.0,
+    "device": "auto",
+    "train_samples": 15000,
+    "val_samples": 3000,
+    "seed": 42,
+    "run_name": "",
+    "checkpoint_dir": "/home/claude/Handwriting_Recognizer_AI/checkpoints",
+    "resume": "checkpoints/char_char_cnn_synthetic_last.pt",
+    "num_workers": 0,
+    "max_train_samples": 0,
+    "model_config": {}
+  },
+  "meta": {
+    "data_source": "synthetic",
+    "device": "cpu",
+    "synthetic": true,
+    "parameters": 331294,
+    "train_samples": 15000,
+    "val_samples": 3000,
+    "test_samples": 3000,
+    "note": "Trained on SYNTHETIC font-based data (not real handwriting). Metrics only describe performance on the same kind of synthetic data."
+  }
+}

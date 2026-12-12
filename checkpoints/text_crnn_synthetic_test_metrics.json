@@ -1,0 +1,48 @@
+{
+  "test_cer": 0.0022654332641117614,
+  "test_wer": 0.010186757215619695,
+  "test_line_acc": 0.975,
+  "data_source": "synthetic",
+  "examples": [
+    {
+      "reference": "but that by my letter",
+      "prediction": "but that by my letter",
+      "confidence": 0.9993
+    },
+    {
+      "reference": "may not make",
+      "prediction": "may not make",
+      "confidence": 0.9996
+    },
+    {
+      "reference": "who? School",
+      "prediction": "who? School",
+      "confidence": 0.9965
+    },
+    {
+      "reference": "Like 7149",
+      "prediction": "Like 7149",
+      "confidence": 0.9956
+    },
+    {
+      "reference": "today your long",
+      "prediction": "today your long",
+      "confidence": 0.9989
+    },
+    {
+      "reference": "and",
+      "prediction": "and",
+      "confidence": 0.9977
+    },
+    {
+      "reference": "been",
+      "prediction": "been",
+      "confidence": 0.9996
+    },
+    {
+      "reference": "letter would 7098",
+      "prediction": "letter would 7098",
+      "confidence": 0.9991
+    }
+  ]
+}

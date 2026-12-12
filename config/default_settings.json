@@ -1,0 +1,18 @@
+{
+  "theme": "dark",
+  "device": "auto",
+  "denoise": true,
+  "enhance": true,
+  "remove_background": true,
+  "binarization": "otsu",
+  "deskew": true,
+  "use_beam_search": false,
+  "beam_width": 10,
+  "low_confidence_threshold": 0.6,
+  "save_history": true,
+  "camera_index": 0,
+  "default_mode": "text",
+  "active_digit_checkpoint": "",
+  "active_char_checkpoint": "",
+  "active_text_checkpoint": ""
+}

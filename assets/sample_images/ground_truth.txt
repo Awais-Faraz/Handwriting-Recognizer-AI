@@ -1,0 +1,13 @@
+[demo_text_page.png]
+Hello world 2026
+the quick river, please
+Thank you very much!
+
+[demo_text_page2.png]
+Good morning everyone.
+Write a letter today
+Call 555 0199 now
+
+[demo_digits.png]
+4096 1234
+8675309
